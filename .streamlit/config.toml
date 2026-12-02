@@ -1,0 +1,86 @@
+# Dual light/dark academic theme for Tomato Leaf Disease Classification
+
+[theme]
+showWidgetBorder = true
+showSidebarBorder = true
+baseRadius = "8px"
+buttonRadius = "8px"
+paddingTop = "1.25rem"
+paddingBottom = "2rem"
+font = "'Inter':https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+headingFont = "'Inter':https://fonts.googleapis.com/css2?family=Inter:wght@600;700&display=swap"
+codeFont = "'JetBrains Mono':https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap"
+baseFontSize = 14
+baseFontWeight = 400
+codeFontSize = "0.85rem"
+headingFontSizes = ["30px", "22px", "18px", "16px", "14px", "13px"]
+headingFontWeights = [700, 600, 600, 600, 600, 600]
+metricValueFontSize = "1.5rem"
+metricValueFontWeight = 700
+linkUnderline = false
+
+[theme.light]
+primaryColor = "#15803D"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F8FAF9"
+codeBackgroundColor = "#F1F5F9"
+textColor = "#0F172A"
+linkColor = "#15803D"
+borderColor = "#E2E8F0"
+codeTextColor = "#0F172A"
+grayColor = "#64748B"
+blueColor = "#2563EB"
+greenColor = "#15803D"
+redColor = "#DC2626"
+yellowColor = "#CA8A04"
+orangeColor = "#D97706"
+violetColor = "#7C3AED"
+chartCategoricalColors = ["#15803D", "#2563EB", "#D97706", "#0D9488", "#64748B", "#DC2626", "#7C3AED"]
+dataframeBorderColor = "#E2E8F0"
+dataframeHeaderBackgroundColor = "#F1F5F9"
+dataframeHeaderTextColor = "#0F172A"
+
+[theme.dark]
+primaryColor = "#15803D"
+backgroundColor = "#0B1120"
+secondaryBackgroundColor = "#131C2E"
+codeBackgroundColor = "#1E293B"
+textColor = "#F1F5F9"
+linkColor = "#4ADE80"
+borderColor = "#243247"
+codeTextColor = "#E2E8F0"
+grayColor = "#94A3B8"
+blueColor = "#60A5FA"
+greenColor = "#22C55E"
+redColor = "#F87171"
+yellowColor = "#FACC15"
+orangeColor = "#F59E0B"
+violetColor = "#A78BFA"
+chartCategoricalColors = ["#22C55E", "#60A5FA", "#F59E0B", "#2DD4BF", "#94A3B8", "#F87171", "#A78BFA"]
+dataframeBorderColor = "#243247"
+dataframeHeaderBackgroundColor = "#1E293B"
+dataframeHeaderTextColor = "#F8FAFC"
+
+[theme.light.sidebar]
+paddingTop = "1rem"
+paddingBottom = "1.5rem"
+backgroundColor = "#F3F6F4"
+secondaryBackgroundColor = "#FFFFFF"
+codeBackgroundColor = "#E2E8F0"
+textColor = "#0F172A"
+borderColor = "#E2E8F0"
+primaryColor = "#15803D"
+linkColor = "#15803D"
+codeTextColor = "#0F172A"
+
+[theme.dark.sidebar]
+paddingTop = "1rem"
+paddingBottom = "1.5rem"
+backgroundColor = "#070C17"
+secondaryBackgroundColor = "#131C2E"
+codeBackgroundColor = "#1E293B"
+textColor = "#F1F5F9"
+borderColor = "#243247"
+primaryColor = "#15803D"
+linkColor = "#4ADE80"
+codeTextColor = "#E2E8F0"
