@@ -7,3 +7,13 @@ venv/
 .streamlit/secrets.toml
 .DS_Store
 Thumbs.db
+
+# Local presentation, After Effects showcase, notes, and scratch artifacts (keep GitHub/Streamlit clean)
+*.pptx
+*.mp4
+*.mov
+*.aep
+video_ae/
+prompt-skill-explore-folder.md
+codeocean_capsule/
+results/
